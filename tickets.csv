@@ -1,0 +1,124 @@
+subject,body,category
+Refund taking too long,My refund has been delayed for more than a week.,BILLING
+Refund pending,The refund for my cancelled order is still pending.,BILLING
+Refund amount missing,I received only part of my expected refund amount.,BILLING
+Refund for cancelled order,I cancelled my order but have not received the refund.,BILLING
+Card charged incorrectly,My card was charged an incorrect amount.,BILLING
+Card charged after cancellation,I was charged even though I cancelled the order.,BILLING
+Multiple charges,I can see multiple charges for one purchase.,BILLING
+Payment reversed,My payment was reversed and I am not sure why.,BILLING
+Payment authorization,There is a pending authorization charge on my card.,BILLING
+Payment verification,I need help verifying my payment.,BILLING
+Bank transfer issue,My bank transfer has not appeared in my account.,BILLING
+Bank payment pending,The bank payment is still pending.,BILLING
+Transaction failed,My transaction failed during checkout.,BILLING
+Transaction history,I need help understanding a transaction in my history.,BILLING
+Billing cycle,When does my current billing cycle end?,BILLING
+Next invoice,When will my next invoice be generated?,BILLING
+Invoice email,I did not receive my invoice by email.,BILLING
+Invoice correction,Please correct the information on my invoice.,BILLING
+Receipt missing,I cannot find the receipt for my purchase.,BILLING
+Payment receipt missing,The receipt for my payment has not been sent.,BILLING
+Currency charge,Why was I charged in a different currency?,BILLING
+Exchange rate,Can you explain the exchange rate used for my payment?,BILLING
+Tax charge,I do not understand the tax included in my bill.,BILLING
+Billing notification,I received a billing notification that I do not understand.,BILLING
+Payment method failed,My saved payment method is no longer working.,BILLING
+Update card,I want to replace my expired payment card.,BILLING
+Expired card,My card has expired and I need to update my billing details.,BILLING
+Billing profile,I need to update my billing profile.,BILLING
+Charge dispute,I want to dispute a charge on my account.,BILLING
+Unauthorized payment,I do not recognize this payment on my account.,BILLING
+
+Unable to sign in,The system will not allow me to sign in.,TECHNICAL
+Login page error,I get an error every time I open the login page.,TECHNICAL
+Incorrect login behavior,My correct credentials are not being accepted.,TECHNICAL
+Password reset error,The password reset process is failing.,TECHNICAL
+Reset email missing,I requested a password reset but did not receive the email.,TECHNICAL
+Account locked,My account appears to be locked and I cannot access it.,TECHNICAL
+Application unavailable,The application is unavailable at the moment.,TECHNICAL
+Website outage,The website appears to be experiencing an outage.,TECHNICAL
+Server unavailable,The server is not responding to requests.,TECHNICAL
+Internal server error,I receive an internal server error when using the service.,TECHNICAL
+503 error,The application is returning a 503 error.,TECHNICAL
+404 error,I receive a 404 error when opening a page.,TECHNICAL
+Broken link,A link in the application is not working.,TECHNICAL
+Page error,A page displays an error instead of loading.,TECHNICAL
+Loading problem,The application stays on the loading screen.,TECHNICAL
+Application freezing,The application freezes when I try to use it.,TECHNICAL
+Application crashing,The application closes unexpectedly.,TECHNICAL
+Mobile application issue,The mobile app is not responding correctly.,TECHNICAL
+Desktop application issue,The desktop application stopped working.,TECHNICAL
+Browser compatibility,The application does not work correctly in my browser.,TECHNICAL
+Chrome issue,The dashboard is not working properly in Chrome.,TECHNICAL
+Safari issue,The website has problems when I use Safari.,TECHNICAL
+Network error,I receive a network error when accessing the service.,TECHNICAL
+Connection lost,The connection to the application keeps getting lost.,TECHNICAL
+Timeout error,The request times out before the page loads.,TECHNICAL
+API timeout,Our API calls are timing out.,TECHNICAL
+API authentication error,Our API authentication requests are failing.,TECHNICAL
+API response error,The API is returning an unexpected response.,TECHNICAL
+Integration problem,Our integration stopped synchronizing data.,TECHNICAL
+Data synchronization issue,The system is not synchronizing the latest data.,TECHNICAL
+
+Vacation balance,I want to check my remaining vacation balance.,HR
+Annual leave,How do I apply for annual leave?,HR
+Leave approval,Can you tell me whether my leave request was approved?,HR
+Leave cancellation,I need to cancel my previously submitted leave request.,HR
+Leave rejection,Why was my leave request rejected?,HR
+Medical leave,What documents are needed for medical leave?,HR
+Maternity leave,Can you explain the maternity leave policy?,HR
+Parental leave,What is the company's parental leave policy?,HR
+Holiday policy,Can you explain the company holiday policy?,HR
+Company holidays,Please send me the list of company holidays.,HR
+Salary slip,Where can I download my salary slip?,HR
+Salary payment,My salary payment has not been credited yet.,HR
+Salary deduction,I noticed an unexpected deduction from my salary.,HR
+Payroll error,There seems to be an error in my payroll.,HR
+Payroll date,When will this month's salary be processed?,HR
+Benefits policy,Where can I read about employee benefits?,HR
+Insurance coverage,What does my employee insurance cover?,HR
+Insurance enrollment,How can I enroll in the employee insurance plan?,HR
+Employee onboarding,When does the onboarding process begin?,HR
+Onboarding documents,Which documents do I need to submit during onboarding?,HR
+Employee portal,I cannot find my information in the employee portal.,HR
+Employee records,There is incorrect information in my employee records.,HR
+Personal details,I need to change my personal details in the HR system.,HR
+Bank details,I need to update my bank details for payroll.,HR
+Attendance correction,Please correct my attendance for yesterday.,HR
+Attendance record,My attendance record is showing incorrect hours.,HR
+Work from home,Can I work from home tomorrow?,HR
+Remote work policy,Where can I find the remote work policy?,HR
+Performance appraisal,When will performance appraisals be completed?,HR
+Career development,Can you tell me about career development opportunities?,HR
+
+About the product,Can you tell me what your product does?,GENERAL
+Product overview,I would like a general overview of the product.,GENERAL
+Product capabilities,What can your product do?,GENERAL
+Product usage,Can you explain how the product is normally used?,GENERAL
+Service overview,Please give me an overview of your services.,GENERAL
+Company background,I would like to learn about your company.,GENERAL
+Company history,Can you provide some information about the company history?,GENERAL
+Support hours,What time is your support team available?,GENERAL
+Support contact,What is the best way to contact support?,GENERAL
+Customer support,How can I reach customer support?,GENERAL
+Help information,Where can I find general help information?,GENERAL
+User guide,Where can I find the user guide?,GENERAL
+Help documentation,Do you have documentation for new users?,GENERAL
+Getting started guide,Is there a guide for getting started?,GENERAL
+Product tutorial,Do you have a tutorial for using the product?,GENERAL
+Demo request,I would like to schedule a product demo.,GENERAL
+Trial information,How does the free trial work?,GENERAL
+Trial availability,Can I try the product before purchasing?,GENERAL
+Pricing plans,What plans are available for your service?,GENERAL
+Plan comparison,Can you explain the differences between the available plans?,GENERAL
+Service options,What service options do you provide?,GENERAL
+Account types,What types of accounts are available?,GENERAL
+Supported platforms,Which platforms are supported by the product?,GENERAL
+Supported devices,Which devices can I use with your service?,GENERAL
+Language support,Does the product support multiple languages?,GENERAL
+International availability,Is your service available internationally?,GENERAL
+Terms of use,Where can I find the terms of use?,GENERAL
+Privacy policy,Can you tell me where to find the privacy policy?,GENERAL
+Feedback submission,How can I submit feedback about the product?,GENERAL
+Product suggestion,Where can I send a suggestion for a new feature?,GENERAL
